@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Datasets / generated data
+data/
+*.zip
+*.tar
+*.tar.gz
+
+# Model checkpoints / weights
+*.pth
+*.pt
+*.ckpt
+*.onnx
+*.safetensors
+
+# Training outputs
+outputs/
+runs/
+logs/
+wandb/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment / secrets
+.env
+.env.*
+
+# macOS
+.DS_Store
+
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
