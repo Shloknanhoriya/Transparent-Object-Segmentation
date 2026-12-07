@@ -1,0 +1,62 @@
+{
+  "easy": {
+    "glass_iou": 0.9251583800844675,
+    "background_iou": 0.9716583830831685,
+    "mean_iou": 0.948408381583818,
+    "dice": 0.9611244349089612,
+    "precision": 0.9561369768801449,
+    "recall": 0.9661641975168079,
+    "pixel_accuracy": 0.9790115935588696,
+    "images": 3491,
+    "empty_gt": 0,
+    "empty_predictions": 0,
+    "false_empty": 0,
+    "latency_ms": 354.84928967288334,
+    "confusion_counts": {
+      "tp": 237433582,
+      "fp": 10892325,
+      "fn": 8315104,
+      "tn": 658503693
+    }
+  },
+  "hard": {
+    "glass_iou": 0.7911672345676345,
+    "background_iou": 0.8949040985970995,
+    "mean_iou": 0.8430356665823671,
+    "dice": 0.8834096775543266,
+    "precision": 0.8797402097721535,
+    "recall": 0.8871098848490964,
+    "pixel_accuracy": 0.9248325995218283,
+    "images": 937,
+    "empty_gt": 0,
+    "empty_predictions": 1,
+    "false_empty": 1,
+    "latency_ms": 355.3668559626604,
+    "confusion_counts": {
+      "tp": 69948547,
+      "fp": 9561911,
+      "fn": 8901377,
+      "tn": 157217093
+    }
+  },
+  "overall": {
+    "glass_iou": 0.8908262388306747,
+    "background_iou": 0.955857637593563,
+    "mean_iou": 0.9233419382121189,
+    "dice": 0.9422613464276651,
+    "precision": 0.9376083980189324,
+    "recall": 0.946960706332045,
+    "pixel_accuracy": 0.9675468877294414,
+    "images": 4428,
+    "empty_gt": 0,
+    "empty_predictions": 1,
+    "false_empty": 1,
+    "latency_ms": 354.95881081414825,
+    "confusion_counts": {
+      "tp": 307382129,
+      "fp": 20454236,
+      "fn": 17216481,
+      "tn": 815720786
+    }
+  }
+}

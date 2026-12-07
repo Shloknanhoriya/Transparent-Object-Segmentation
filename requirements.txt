@@ -1,11 +1,16 @@
-torch
-torchvision
-transformers
-albumentations
-opencv-python
-numpy
-pillow
-matplotlib
-tqdm
-pyyaml
-tensorboard
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+torch==2.14.0+cpu; platform_system == "Linux"
+torchvision==0.29.0+cpu; platform_system == "Linux"
+
+torch==2.14.0; platform_system != "Linux"
+torchvision==0.29.0; platform_system != "Linux"
+
+segmentation-models-pytorch==0.6.0
+opencv-python-headless==5.0.0.93
+numpy==2.4.6
+Pillow==12.3.0
+streamlit==1.68.0
+huggingface_hub==1.32.0
+matplotlib==3.11.2
+tqdm==4.70.1

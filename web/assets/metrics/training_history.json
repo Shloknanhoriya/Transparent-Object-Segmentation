@@ -1,0 +1,167 @@
+{
+  "config": {
+    "dataset_path": "/kaggle/input/datasets/shloknanhoriya/trans10k-glass-segmentation/trans10k",
+    "checkpoint_path": "/kaggle/input/datasets/shloknanhoriya/glassseg-corrective-finetuning/glassseg_deeplabv3plus.pth",
+    "output_dir": "/kaggle/working/glassseg_corrected",
+    "orientation": "auto",
+    "epochs": 5,
+    "batch_size": 8,
+    "lr": 0.0001,
+    "workers": 2,
+    "seed": 42,
+    "self_test": false,
+    "preflight": false,
+    "smoke": false,
+    "train": true
+  },
+  "initial_validation": {
+    "glass_iou": 0.516820405170581,
+    "background_iou": 0.8344457790436289,
+    "mean_iou": 0.675633092107105,
+    "dice": 0.6814523372824215,
+    "precision": 0.927771143632538,
+    "recall": 0.5384866928644765,
+    "pixel_accuracy": 0.8593518562316894,
+    "loss": 1.4292514989972114,
+    "images": 1000,
+    "empty_predictions": 556
+  },
+  "epochs": [
+    {
+      "epoch": 1,
+      "train": {
+        "glass_iou": 0.8628081073796521,
+        "background_iou": 0.9449523717188606,
+        "mean_iou": 0.9038802395492563,
+        "dice": 0.9263521067592244,
+        "precision": 0.9302298236097154,
+        "recall": 0.9225065846771542,
+        "pixel_accuracy": 0.959108813187198,
+        "loss": 0.12117850305790137,
+        "images": 4999,
+        "empty_predictions": 33
+      },
+      "validation": {
+        "glass_iou": 0.8611939527549417,
+        "background_iou": 0.9434270466318578,
+        "mean_iou": 0.9023104996933997,
+        "dice": 0.9254209659129843,
+        "precision": 0.920940310292877,
+        "recall": 0.9299454342087148,
+        "pixel_accuracy": 0.9581249847412109,
+        "loss": 0.12071985456347466,
+        "images": 1000,
+        "empty_predictions": 0
+      }
+    },
+    {
+      "epoch": 2,
+      "train": {
+        "glass_iou": 0.9067167088814959,
+        "background_iou": 0.9629313140951855,
+        "mean_iou": 0.9348240114883407,
+        "dice": 0.9510764810084319,
+        "precision": 0.9517276308894416,
+        "recall": 0.9504262215214044,
+        "pixel_accuracy": 0.9727498020356025,
+        "loss": 0.07194270297011558,
+        "images": 4999,
+        "empty_predictions": 1
+      },
+      "validation": {
+        "glass_iou": 0.8718386309650056,
+        "background_iou": 0.94853065795567,
+        "mean_iou": 0.9101846444603379,
+        "dice": 0.9315318281635622,
+        "precision": 0.9348425898008088,
+        "recall": 0.9282444340122428,
+        "pixel_accuracy": 0.9618781929016114,
+        "loss": 0.10689233508706093,
+        "images": 1000,
+        "empty_predictions": 0
+      }
+    },
+    {
+      "epoch": 3,
+      "train": {
+        "glass_iou": 0.9241880088169259,
+        "background_iou": 0.9699957540929414,
+        "mean_iou": 0.9470918814549336,
+        "dice": 0.9606005282042649,
+        "precision": 0.9603426771391266,
+        "recall": 0.9608585177721063,
+        "pixel_accuracy": 0.9780312202577234,
+        "loss": 0.05750613817455149,
+        "images": 4999,
+        "empty_predictions": 1
+      },
+      "validation": {
+        "glass_iou": 0.8807775985616376,
+        "background_iou": 0.9521779382180842,
+        "mean_iou": 0.9164777683898608,
+        "dice": 0.9366100481367174,
+        "precision": 0.9387838883589971,
+        "recall": 0.9344462521091311,
+        "pixel_accuracy": 0.964662483215332,
+        "loss": 0.10707769025862217,
+        "images": 1000,
+        "empty_predictions": 0
+      }
+    },
+    {
+      "epoch": 4,
+      "train": {
+        "glass_iou": 0.9355437220064182,
+        "background_iou": 0.9745703755698852,
+        "mean_iou": 0.9550570487881518,
+        "dice": 0.9666986194831263,
+        "precision": 0.9658844760427698,
+        "recall": 0.9675141365633493,
+        "pixel_accuracy": 0.9814259681159865,
+        "loss": 0.04844962680612857,
+        "images": 4999,
+        "empty_predictions": 1
+      },
+      "validation": {
+        "glass_iou": 0.8860888029582057,
+        "background_iou": 0.953906986741243,
+        "mean_iou": 0.9199978948497243,
+        "dice": 0.9396045420220235,
+        "precision": 0.9345908018768522,
+        "recall": 0.9446723660969262,
+        "pixel_accuracy": 0.9660718269348144,
+        "loss": 0.10193273973464965,
+        "images": 1000,
+        "empty_predictions": 0
+      }
+    },
+    {
+      "epoch": 5,
+      "train": {
+        "glass_iou": 0.9404815377739837,
+        "background_iou": 0.9765612572393665,
+        "mean_iou": 0.9585213975066751,
+        "dice": 0.9693279935586027,
+        "precision": 0.9684765674950738,
+        "recall": 0.9701809179840706,
+        "pixel_accuracy": 0.9828960169170065,
+        "loss": 0.04425884656284685,
+        "images": 4999,
+        "empty_predictions": 0
+      },
+      "validation": {
+        "glass_iou": 0.8888094457625528,
+        "background_iou": 0.9549105623621493,
+        "mean_iou": 0.921860004062351,
+        "dice": 0.9411319365821166,
+        "precision": 0.9340609290649101,
+        "recall": 0.9483108182976204,
+        "pixel_accuracy": 0.966856372833252,
+        "loss": 0.09830121842026711,
+        "images": 1000,
+        "empty_predictions": 0
+      }
+    }
+  ],
+  "best_epoch": 5
+}
