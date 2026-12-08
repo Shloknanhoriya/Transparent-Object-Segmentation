@@ -28,6 +28,14 @@ import streamlit as st
 from PIL import Image, ImageOps
 
 # Import postprocessing functions
+# Ensure project modules are accessible on Streamlit Cloud.
+import sys
+from pathlib import Path
+
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
+if str(PROJECT_ROOT) not in sys.path:
+    sys.path.insert(0, str(PROJECT_ROOT))
+
 from src.glassseg.model_loader import ModelLoadError, load_model_cpu
 from src.glassseg.postprocessing import morphological_refine
 from src.glassseg.tta import postprocess_probability, predict_with_tta
